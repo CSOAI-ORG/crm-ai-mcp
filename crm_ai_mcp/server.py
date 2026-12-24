@@ -14,7 +14,7 @@ Run:     python server.py
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import math
 from collections import defaultdict
@@ -656,7 +656,7 @@ def followup_scheduler(contacts: list[dict], strategy: str = "standard", api_key
     last contact date, and engagement strategy.
 
     Args:
-        contacts: List as [{"name": "X", "email": "x@y.com", "last_contact_date": "2026-01-01", "priority": "high", "deal_value": 50000}]
+        contacts: List as [{"name": "X", "email": "x@example.com", "last_contact_date": "2026-01-01", "priority": "high", "deal_value": 50000}]
         strategy: Follow-up cadence (aggressive, standard, nurture, reactivation)
 
     Behavior:
